@@ -35,13 +35,13 @@
 </br></br></br>
 <div>  
   <h4>🏃 Stats</h4>
-  <img src="https://github-readme-stats.vercel.app/api?username=okwangdori&show_icons=true&theme=merko"></img>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=okwangdori&layout=compact&theme=merko"></img>
+  <img src="https://github-readme-stats.vercel.app/api?username=ozo303&show_icons=true&theme=merko"></img>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ozo303&layout=compact&theme=merko"></img>
 </div>
 </br></br></br>
 <div>
   <h4>✨ Portfolio</h4>
-  <a href="http://okwangdori.github.io">
+  <a href="http://ozo303.github.io">
 <!--     <img style="height:400px;" src="https://user-images.githubusercontent.com/111365376/220102358-dde02b39-f133-4d56-8bfa-7fbd5b07b2df.PNG"></img> -->
     <img style="height:350px;" src="https://user-images.githubusercontent.com/111365376/220105486-7b158517-4e47-4178-8ba9-7d2b7ac09a82.PNG"></img>  
   </a>
